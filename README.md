@@ -21,7 +21,7 @@ Third-party entries are references to the upstream repositories, not copies.
 
 ## Reproduce the full setup
 
-[`scripts/install-companions.sh`](scripts/install-companions.sh) installs every plugin and skill in the [catalog](docs/CATALOG.md) (design, frontend, testing, marketing/SEO) at user scope.
+[`scripts/install-companions.sh`](scripts/install-companions.sh) installs every plugin and skill in the [catalog](docs/CATALOG.md) (design, frontend, testing, AI engineering, databases, automation, games, writing, research, mobile, git and marketing/SEO) at user scope.
 
 ```bash
 scripts/install-companions.sh --dry-run   # print what would run
@@ -38,8 +38,13 @@ plugins/astryx-design/            the one plugin authored here
 docs/CATALOG.md                   every installed plugin and skill, by purpose
 docs/web-design-workflow.md       design workflow notes
 docs/skills-bundle-manifest.md    names of a large local skill bundle (not redistributed)
+CHANGELOG.md                      version history
 scripts/install-companions.sh     reproducible installer
 ```
+
+## Choosing what to install
+
+Every installed skill adds its description to each session's context. Install the categories you actually use rather than everything; the catalog lists each skill's source and scanner rating so you can pick. Skills that need a paid account or API key are deliberately left out.
 
 ## Security
 

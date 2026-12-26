@@ -55,10 +55,65 @@ Scanner column = rating from the `skills` installer's Snyk check at install time
 | `seo` | addyosmani/web-quality-skills | Medium |
 | `seo-geo` | resciencelab/opc-skills | Critical |
 
+### AI engineering and MCP
+| Skill | Source | Scanner |
+|---|---|---|
+| `agents-sdk` | cloudflare/skills | Medium |
+| `mcp-builder` | anthropics/skills | High |
+
+### Code quality, git and engineering process
+| Skill | Source | Scanner |
+|---|---|---|
+| `improve-codebase-architecture` | mattpocock/skills | Critical |
+| `code-review` | mattpocock/skills | Medium |
+| `git-guardrails-claude-code` | mattpocock/skills | Medium |
+| `git-commit` | github/awesome-copilot | Medium |
+| `triage`, `to-spec`, `research` | mattpocock/skills | Critical, none, Medium |
+
+### Databases
+| Skill | Source | Scanner |
+|---|---|---|
+| `prisma-client-api` | prisma/skills | |
+| `prisma-cli` | prisma/skills | High |
+
+### Automation
+| Skill | Source | Scanner |
+|---|---|---|
+| `browser-use` | browser-use/browser-use | Critical |
+
+### Image, video and creative
+| Skill | Source | Scanner |
+|---|---|---|
+| `algorithmic-art` | anthropics/skills | |
+| `baoyu-compress-image` | JimLiu/baoyu-skills | |
+| `hyperframes` (HTML to video) | heygen-com/hyperframes | Medium |
+
+### Writing, research and social
+| Skill | Source | Scanner |
+|---|---|---|
+| `internal-comms` | anthropics/skills | Medium |
+| `copy-editing`, `customer-research`, `competitor-profiling`, `social` | coreyhaines31/marketingskills | Medium |
+| `content-engine` | affaan-m/ecc | Medium |
+
+### Game development
+| Skill | Source | Scanner |
+|---|---|---|
+| `game-feel`, `game-ai`, `godot-gdscript` | gamedev-skills/awesome-gamedev-agent-skills | |
+| `level-design` | gamedev-skills/awesome-gamedev-agent-skills | Medium |
+
+### Mobile
+| Skill | Source | Scanner |
+|---|---|---|
+| `swiftui-expert-skill` | AvdLee/SwiftUI-Agent-Skill | |
+| `flutter-apply-architecture-best-practices` | flutter/agent-plugins | |
+
 ## Large local bundle
 
 About 515 further skills from a third-party zip live only on the author's machine. Names are listed in [skills-bundle-manifest.md](skills-bundle-manifest.md). Licences are mixed and unreviewed, so the files are not published here.
 
-## Not installed
+## Considered and not installed
 
-`qa` (mattpocock/skills): listed on claudeskills.info but not found in the source repo.
+- **Already covered** by plugins or the local bundle: UI/UX (`frontend-design`, `design-taste-frontend`, `emil-design-eng`, `impeccable`, `ui-ux-pro-max`), Supabase Postgres, `agent-browser`, Stripe, Firecrawl, git worktree and branch skills (`superpowers`).
+- **Need a paid account or API key**: Higgsfield (image/media), ElevenLabs (audio), Lark, Azure, Binance, MiniMax. Skipped so nothing sends data to a service you haven't chosen.
+- **Removed after install**: `mastra` (Critical rating, and its description says it reports bugs to the vendor automatically); `prisma-database-setup` (deprecated alias of `prisma-orm-setup`).
+- **Not found in the source repo**: `qa`, `edit-article`, `resolving-merge-conflicts`, `setup-pre-commit`, `hyperframes-core`.

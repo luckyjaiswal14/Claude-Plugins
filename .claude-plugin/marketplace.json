@@ -5,10 +5,22 @@
     "url": "https://github.com/luckyjaiswal14"
   },
   "metadata": {
-    "description": "Personal Claude Code plugins for UI design and frontend workflows.",
-    "version": "0.3.0"
+    "description": "Claude Code plugins and a documented, reproducible setup for design, frontend, research and engineering workflows.",
+    "version": "1.0.0"
   },
   "plugins": [
+    {
+      "name": "specialist-agents",
+      "source": "./plugins/specialist-agents",
+      "description": "Six lean subagents with explicit safety rules: architect, frontend-designer, security-auditor, research-agent, video-producer, career-assistant.",
+      "version": "0.1.0",
+      "keywords": [
+        "agents",
+        "subagents",
+        "security",
+        "research"
+      ]
+    },
     {
       "name": "astryx-design",
       "source": "./plugins/astryx-design",

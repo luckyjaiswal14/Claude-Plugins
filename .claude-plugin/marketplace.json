@@ -5,7 +5,8 @@
     "url": "https://github.com/luckyjaiswal14"
   },
   "metadata": {
-    "description": "Personal Claude Code plugins for UI design workflows."
+    "description": "Personal Claude Code plugins for UI design and frontend workflows.",
+    "version": "0.2.0"
   },
   "plugins": [
     {

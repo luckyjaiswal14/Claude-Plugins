@@ -1,0 +1,9 @@
+{
+  "name": "specialist-agents",
+  "version": "0.1.0",
+  "description": "Six lean, safety-minded subagents: architect, frontend designer, security auditor, research analyst, video producer and career assistant.",
+  "author": { "name": "Lucky Jaiswal", "url": "https://github.com/luckyjaiswal14" },
+  "repository": "https://github.com/luckyjaiswal14/Claude-Plugins",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "architecture", "security", "research", "frontend", "video", "career"]
+}

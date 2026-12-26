@@ -1,0 +1,83 @@
+# Source of truth for scripts/install-companions.sh and for the checks in scripts/validate.sh.
+# Format: kind|group|source|items     (lines starting with # are comments)
+#   plugin|group|<marketplace repo>|<plugin>@<marketplace>
+#   skill |group|<skills repo>|<skill> [<skill> ...]   ("-" installs every skill in the repo)
+#   uvtool|group|<package or URL>|<executable used for the check>
+#   mcp   |group|<server name>|<transport> <command-or-url> [args...]
+# Every plugin/skill/tool named here must also appear in docs/CATALOG.md (checked in CI).
+
+# --- Plugins -----------------------------------------------------------------
+plugin|engineering|luckyjaiswal14/Claude-Plugins|specialist-agents@luckyjaiswal-plugins
+plugin|design|luckyjaiswal14/Claude-Plugins|astryx-design@luckyjaiswal-plugins
+plugin|design|meta/astryx|astryx@astryx
+plugin|design|21st-dev/claude-code-plugin|21st@21st
+plugin|design|pbakaus/impeccable|impeccable@impeccable
+plugin|design|nextlevelbuilder/ui-ux-pro-max-skill|ui-ux-pro-max@ui-ux-pro-max-skill
+plugin|design|zarazhangrui/frontend-slides|frontend-slides@frontend-slides
+plugin|design|heydamir/unslop|unslop@heydamir
+plugin|engineering|obra/superpowers|superpowers@superpowers-dev
+plugin|engineering|anthropics/claude-plugins-official|claude-code-setup@claude-plugins-official
+plugin|engineering|google/elephant-goldfish-model|egm@egm
+plugin|productivity|anthropics/skills|document-skills@anthropic-agent-skills
+plugin|productivity|blader/humanizer|humanizer@humanizer
+plugin|business|AgriciDaniel/claude-seo|claude-seo@agricidaniel-claude-seo
+plugin|business|jakeschincariol/founder-skill|founder-skill@founder-skill
+plugin|business|jakeschincariol/replica-skill|replica-skill@replica-skill
+
+# --- Standalone skills ---------------------------------------------------------
+skill|design|Nutlope/hallmark|hallmark
+skill|design|lucasmarkes/hairline|hairline-create hairline-adopt
+skill|design|shadcn-ui/ui|shadcn
+skill|design|jakubkrehel/skills|better-colors better-typography
+skill|design|greensock/gsap-skills|gsap-core gsap-scrolltrigger gsap-timeline gsap-react
+skill|design|googlechrome/modern-web-guidance|modern-web-guidance
+skill|design|anthropics/skills|brand-guidelines web-artifacts-builder algorithmic-art
+skill|design|cloudflare/skills|web-perf
+skill|design|addyosmani/web-quality-skills|performance
+skill|testing|anthropics/skills|webapp-testing
+skill|testing|mattpocock/skills|tdd
+skill|testing|obra/superpowers|test-driven-development
+skill|testing|microsoft/playwright-cli|playwright-cli
+skill|testing|currents-dev/playwright-best-practices-skill|playwright-best-practices
+skill|testing|antfu/skills|vitest
+skill|testing|wshobson/agents|e2e-testing-patterns javascript-testing-patterns python-testing-patterns
+skill|engineering|anthropics/skills|mcp-builder
+skill|engineering|cloudflare/skills|agents-sdk
+skill|engineering|mattpocock/skills|to-spec triage improve-codebase-architecture code-review research git-guardrails-claude-code
+skill|engineering|github/awesome-copilot|git-commit
+skill|engineering|prisma/skills|prisma-client-api prisma-cli
+skill|engineering|browser-use/browser-use|browser-use
+skill|engineering|AvdLee/SwiftUI-Agent-Skill|swiftui-expert-skill
+skill|engineering|flutter/agent-plugins|flutter-apply-architecture-best-practices
+skill|engineering|gamedev-skills/awesome-gamedev-agent-skills|game-feel level-design game-ai godot-gdscript
+skill|engineering|Graphify-Labs/graphify|graphify
+skill|engineering|Lum1104/Understand-Anything|understand
+skill|engineering|HKUDS/CLI-Anything|cli-hub-meta-skill
+skill|security|usestrix/strix|-
+skill|security|cloudflare/security-audit-skill|security-audit
+skill|research|Panniantong/Agent-Reach@agent-reach|-
+skill|business|coreyhaines31/marketingskills|copywriting content-strategy marketing-psychology seo-audit ai-seo programmatic-seo copy-editing customer-research competitor-profiling social
+skill|business|addyosmani/web-quality-skills|seo
+skill|business|resciencelab/opc-skills|seo-geo
+skill|business|affaan-m/ecc|content-engine
+skill|business|anthropics/skills|internal-comms
+skill|productivity|nidhinjs/prompt-master|-
+skill|productivity|ayghri/i-have-adhd|i-have-adhd
+skill|productivity|obsidianmd/obsidian-skills|obsidian-markdown
+skill|productivity|othmanadi/planning-with-files|planning-with-files
+skill|video|heygen-com/hyperframes|hyperframes
+skill|video|kajisho5/ffmpeg-skill|ffmpeg-skill
+skill|video|JimLiu/baoyu-skills|baoyu-compress-image
+
+# --- Command-line tools (isolated with uv; opt-in via --with-tools) -------------
+uvtool|security|strix-agent|strix
+uvtool|research|https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip|agent-reach
+uvtool|engineering|cli-anything-hub|cli-hub
+uvtool|video|auto-editor|auto-editor
+uvtool|video|scenedetect[opencv-headless]|scenedetect
+uvtool|video|yt-dlp|yt-dlp
+
+# --- MCP servers (user scope; opt-in via --with-mcp) ----------------------------
+mcp|testing|playwright|stdio npx -y @playwright/mcp@latest
+mcp|engineering|supabase|http https://mcp.supabase.com/mcp?read_only=true
+mcp|engineering|freellmapi|stdio npx -y freellmapi mcp

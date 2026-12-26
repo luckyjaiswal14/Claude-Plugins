@@ -35,3 +35,19 @@ Review any skill before installing: skills run with your agent's permissions.
 
 - `SKILLS-BUNDLE.md` lists the names of ~515 extra skills installed locally from a third-party zip (not redistributed).
 - Web-design workflow notes (from a personal PDF guide): UI UX Pro Max skill + 21st.dev components + Framer Motion (`npm i framer-motion`) + a structured prompt (audience, goal, style, requirements).
+
+## From claudeskills.info (homepage top picks)
+
+```
+/plugin marketplace add obra/superpowers                 # /plugin install superpowers@superpowers-dev
+npx skills add anthropics/skills --skill brand-guidelines --skill webapp-testing -g --agent claude-code
+npx skills add coreyhaines31/marketingskills --skill copywriting --skill content-strategy --skill marketing-psychology --skill seo-audit --skill ai-seo --skill programmatic-seo -g --agent claude-code
+npx skills add jakubkrehel/skills --skill better-colors -g --agent claude-code
+npx skills add addyosmani/web-quality-skills --skill seo -g --agent claude-code
+npx skills add resciencelab/opc-skills --skill seo-geo -g --agent claude-code
+npx skills add mattpocock/skills --skill tdd -g --agent claude-code
+npx skills add obra/superpowers --skill test-driven-development -g --agent claude-code
+npx skills add microsoft/playwright-cli --skill playwright-cli -g --agent claude-code
+```
+
+Snyk rated `programmatic-seo` and `seo-geo` Critical and `playwright-cli` High in the installer's scan (heuristic, details unreviewed). Review before use.

@@ -21,6 +21,11 @@ Personal Claude Code plugin marketplace.
 ```
 /plugin marketplace add meta/astryx                      # official Astryx plugin
 /plugin marketplace add 21st-dev/claude-code-plugin      # 21st.dev (MCP server, needs sign-in via /mcp)
+/plugin marketplace add anthropics/skills                # then: /plugin install document-skills@anthropic-agent-skills (pptx, docx, xlsx, pdf)
+/plugin marketplace add blader/humanizer                 # /plugin install humanizer@humanizer
+/plugin marketplace add pbakaus/impeccable               # /plugin install impeccable@impeccable
+/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill   # /plugin install ui-ux-pro-max@ui-ux-pro-max-skill
+/plugin marketplace add zarazhangrui/frontend-slides     # /plugin install frontend-slides@frontend-slides
 npx skills add lucasmarkes/hairline -g --agent claude-code   # hairline-create, hairline-adopt
 ```
 

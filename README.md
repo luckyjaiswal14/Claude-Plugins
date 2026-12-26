@@ -30,3 +30,8 @@ npx skills add lucasmarkes/hairline -g --agent claude-code   # hairline-create, 
 ```
 
 Review any skill before installing: skills run with your agent's permissions.
+
+## Local skills bundle and web-design guide
+
+- `SKILLS-BUNDLE.md` lists the names of ~515 extra skills installed locally from a third-party zip (not redistributed).
+- Web-design workflow notes (from a personal PDF guide): UI UX Pro Max skill + 21st.dev components + Framer Motion (`npm i framer-motion`) + a structured prompt (audience, goal, style, requirements).

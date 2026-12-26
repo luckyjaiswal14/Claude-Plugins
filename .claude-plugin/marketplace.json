@@ -1,0 +1,19 @@
+{
+  "name": "luckyjaiswal-plugins",
+  "owner": { "name": "Lucky Jaiswal", "url": "https://github.com/luckyjaiswal14" },
+  "metadata": { "description": "Personal Claude Code plugins for UI design workflows." },
+  "plugins": [
+    {
+      "name": "astryx-design",
+      "source": "./plugins/astryx-design",
+      "description": "Guides Claude to build UIs with the Astryx component library (Meta) using its CLI, templates and theme workflow.",
+      "version": "0.1.0",
+      "keywords": ["astryx", "design-system", "react", "ui"]
+    },
+    {
+      "name": "hallmark",
+      "source": { "source": "github", "repo": "Nutlope/hallmark" },
+      "description": "Third-party (Nutlope, MIT): design skill for new pages that look designed, not generated. Referenced from upstream, not copied."
+    }
+  ]
+}

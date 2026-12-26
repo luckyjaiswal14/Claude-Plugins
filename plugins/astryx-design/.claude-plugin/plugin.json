@@ -1,0 +1,8 @@
+{
+  "name": "astryx-design",
+  "version": "0.1.0",
+  "description": "Build UIs with the Astryx component library (Meta) using its CLI, templates and theme workflow.",
+  "author": { "name": "Lucky Jaiswal", "url": "https://github.com/luckyjaiswal14" },
+  "repository": "https://github.com/luckyjaiswal14/Claude-Plugins",
+  "keywords": ["astryx", "design-system", "react", "ui"]
+}
